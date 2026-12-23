@@ -41,7 +41,7 @@ const noiteBtn=()=>`<button class="pq" data-acao="noite">${document.body.classLi
 function inicio(){
  h=null; Som.pararAmbiente();
  $app.innerHTML=`<div class="barra"><span></span>${noiteBtn()}</div><h1>O Bosque da Eloisa</h1>`+
-  HISTORIAS.map((x,i)=>`<button class="capa" data-historia="${i}">${cena(x.capa)}<div>${x.titulo}</div></button>`).join('');
+  HISTORIAS.map((x,i)=>`<button class="capa" data-historia="${i}">${cena(x.capa)}<div>${x.titulo}</div></button>`).join('')+'<a href="sons/CREDITOS.txt" style="color:inherit;text-align:center;font-size:13px">Créditos dos sons</a>';
  scrollTo(0,0);
 }
 function pagina(){
